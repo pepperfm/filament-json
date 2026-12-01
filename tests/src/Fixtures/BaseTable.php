@@ -57,7 +57,7 @@ class BaseTable extends Component implements HasActions, HasSchemas, HasTable
         return $this->errorBag ??= new MessageBag();
     }
 
-    public function setErrorBag($bag)
+    public function setErrorBag($bag): void
     {
         $this->errorBag = $bag instanceof MessageBag ? $bag : new MessageBag($bag);
     }

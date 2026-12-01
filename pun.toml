@@ -1,0 +1,146 @@
+[files]
+exclude = ["vendor", "node_modules", "storage", "bootstrap/cache", "tests/src/Models"]
+
+[extensions]
+laravel = "on"
+pest = "on"
+phpunit = "on"
+carbon = "on"
+mockery = "on"
+
+[format]
+preset = "laravel"
+
+[format.rules]
+"arrays/syntax" = true
+"arrays/trailing-comma-multiline" = { elements = ["arrays"] }
+"statements/braces-position" = { anonymous-classes-opening-brace = "same-line" }
+"casts/spacing" = "single"
+"classes/definition" = { single-line = true, single-item-single-line = true, multi-line-extends-each-single-line = false, space-before-parenthesis = true }
+"operators/concat-spacing" = "one"
+"functions/declaration" = { closure-fn-spacing = "none" }
+"operators/new-parentheses" = { named-class = true, anonymous-class = false }
+"imports/ordered" = { sort = "none" }
+"phpdoc/align" = { align = "left", tags = ["param", "property", "property-read", "property-write", "var", "type", "throws", "return"] }
+"phpdoc/order" = ["param", "throw", "return"]
+"phpdoc/separation" = { groups = [["deprecated", "link", "see", "since"], ["author", "copyright", "license"], ["category", "package", "subpackage"], ["param", "property", "property-read", "property-write"], ["return"], ['OA\*', "#[*"]] }
+"phpdoc/tag-type" = { tags = { api = "annotation", author = "annotation", copyright = "annotation", deprecated = "annotation", example = "annotation", global = "annotation", internal = "annotation", license = "annotation", method = "annotation", package = "annotation", param = "annotation", property = "annotation", return = "annotation", see = "annotation", since = "annotation", throws = "annotation", todo = "annotation", uses = "annotation", var = "annotation", version = "annotation" } }
+"comments/align-multiline" = true
+"attributes/no-block-spaces" = true
+"functions/backtick-to-shell-exec" = true
+"casing/class-reference" = true
+"tags/echo-syntax" = true
+"control-flow/empty-loop-body" = true
+"control-flow/empty-loop-condition" = true
+"imports/global-namespace" = { import-classes = false }
+"strings/heredoc-indentation" = true
+"comments/multiline-delimiters" = true
+"control-flow/no-break-comment" = true
+"comments/no-empty" = true
+"operators/no-useless-concat" = true
+"arrays/no-space-in-empty" = true
+"types/ordered" = { null-position = "last" }
+"phpunit/fqcn-annotation" = true
+"phpdoc/annotation-without-dot" = true
+"phpdoc/no-alias-tag" = { replacements = { const = "var", link = "see", property-read = "property", property-write = "property", type = "var" } }
+"phpdoc/no-duplicate-types" = true
+"phpdoc/order-by-value" = true
+"phpdoc/return-self-reference" = { replacements = { this = "$this", "@this" = "$this", "$self" = "static", "@self" = "static", "$static" = "static", "@static" = "static" } }
+"phpdoc/tag-casing" = ["inheritdoc"]
+"phpdoc/trim-blank-lines" = true
+"phpdoc/types-order" = { null-position = "last" }
+"phpdoc/var-order" = true
+"statements/semicolon-after-instruction" = true
+"strings/complex-variable" = true
+"operators/standardize-increment" = true
+"strings/implicit-backslashes" = true
+"statements/blank-line-before" = false
+"imports/fully-qualified-strict-types" = false
+"operators/not-with-successor-space" = false
+"phpdoc/var-without-name" = false
+"imports/single-per-statement" = false
+"statements/single-line-empty-body" = false
+"control-flow/yoda" = false
+
+[lint.rules]
+"refactor/rename-phpdoc-tag" = { replacements = { inheritDocs = "inheritdoc", inheritDoc = "inheritdoc" } }
+"functions/no-unused-closure-use" = "error"
+"style/no-alias-function" = "error"
+"statements/no-empty" = "error"
+"imports/no-unused" = "error"
+"control-flow/no-useless-return" = "error"
+"style/require-ordered-traits" = "error"
+"phpdoc/no-access" = "error"
+"phpdoc/no-package" = "error"
+"phpdoc/no-useless-inheritdoc" = "error"
+"phpdoc/no-misplaced" = { ignored-tags = ["link", "see"] }
+"control-flow/prefer-bare-return" = "error"
+"style/no-array-push" = "error"
+"operators/prefer-coalesce-assign" = "error"
+"control-flow/prefer-combined-isset" = "error"
+"control-flow/prefer-combined-unset" = "error"
+"style/prefer-dirname-levels" = "error"
+"style/prefer-phpdoc-comment" = { ignored-tags = ["todo", "see", "link"] }
+"statements/require-strict-types" = "error"
+"style/prefer-dir-constant" = "error"
+"style/no-ereg" = "error"
+"operators/no-error-suppression" = "error"
+"style/require-final-internal-class" = "error"
+"style/require-fopen-flag-order" = "error"
+"style/require-fopen-binary-flag" = { b-mode = true }
+"refactor/prefer-constant" = "error"
+"style/require-implode-separator" = "error"
+"operators/no-and-or-keywords" = "error"
+"style/prefer-compound-assignment" = "error"
+"style/no-sleep-wakeup" = "error"
+"style/prefer-cast-over-intval" = "error"
+"performance/require-qualified-native-constant" = { strict = false, fix-built-in = false }
+"performance/require-qualified-native-function" = "off"
+"security/no-homoglyph-names" = "error"
+"classes/no-null-property-default" = "error"
+"style/no-php4-constructor" = "error"
+"control-flow/no-superfluous-elseif" = "error"
+"strings/no-trailing-whitespace-in-string" = "error"
+"style/no-redundant-final" = "error"
+"classes/no-unset-on-property" = "error"
+"control-flow/no-useless-else" = "error"
+"operators/no-useless-nullsafe" = "error"
+"style/no-useless-sprintf" = "error"
+"strings/no-non-printable-character" = "error"
+"classes/require-member-order" = { order = ["use_trait", "case", "constant_public", "constant_protected", "constant_private", "property_public", "property_protected", "property_private", "construct", "destruct", "magic", "phpunit"] }
+"phpunit/prefer-specific-assertions" = "error"
+"phpunit/require-data-provider-order" = "error"
+"phpunit/require-data-provider-naming" = "error"
+"phpunit/require-iterable-data-provider" = "error"
+"phpunit/require-static-data-provider" = { force = true }
+"phpunit/prefer-dedicated-assertion" = { target = "5.6" }
+"phpunit/no-assert-internal-type" = { target = "7.5" }
+"phpunit/prefer-expect-exception" = { target = "8.4" }
+"phpunit/prefer-create-mock" = { target = "5.5" }
+"phpunit/prefer-short-will-return" = "error"
+"phpunit/prefer-namespaced" = { target = "6.0" }
+"phpunit/no-expected-exception-annotation" = { target = "4.3" }
+"phpunit/require-test-annotation-style" = "error"
+"phpunit/require-assertion-style" = { call-type = "this" }
+"phpdoc/add-missing-param" = { only-untyped = true }
+"style/add-return-type-from-phpdoc" = "error"
+"style/prefer-pow-operator" = "error"
+"classes/no-protected-in-final" = "error"
+"style/prefer-random-int" = { replacements = { mt_getrandmax = "getrandmax", mt_rand = "random_int", mt_srand = "srand", rand = "random_int" } }
+"control-flow/no-return-assignment" = "error"
+"style/prefer-cast-over-settype" = "error"
+"types/no-loose-comparison" = "error"
+"types/require-strict-param" = "error"
+"style/prefer-empty-string-compare" = "error"
+"strings/require-string-line-ending" = "error"
+"control-flow/no-switch-continue" = "error"
+"style/prefer-short-ternary" = "error"
+"operators/prefer-coalesce" = "error"
+"style/prefer-arrow-function" = "error"
+"types/add-void-return-type" = "error"
+"style/no-redundant-yield-from" = "error"
+"phpunit/require-internal" = "off"
+"phpunit/require-method-casing" = "off"
+"phpunit/require-protected-setup" = "off"
+"phpunit/prefer-assert-same" = "off"
+"phpunit/require-covers" = "off"

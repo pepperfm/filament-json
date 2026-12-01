@@ -43,7 +43,7 @@ Tests use Pest v3 with Orchestra Testbench and Livewire plugin. Test infrastruct
 
 Two tools enforce style — both must pass:
 - **Laravel Pint** (`pint.json`) — Laravel preset
-- **PHP CS Fixer** (`.php-cs-fixer.php`) — @Symfony + @PSR12 + @PHP80Migration rules
+- **Pun** (`pun.toml`) — `composer lint` and `composer lint-hard`
 
 All source files use `declare(strict_types=1)`.
 
