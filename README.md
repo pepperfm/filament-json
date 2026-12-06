@@ -149,7 +149,8 @@ composer require pepperfm/filament-json:^5.0
 No code changes required. All existing `JsonColumn` configuration works as-is.
 
 **Requirements:**
-- PHP 8.2+
+- Filament JSON 5.1.x: PHP `^8.4`
+- Filament JSON 5.0.x: PHP `^8.2`
 - Laravel 11.28+ or 12+
 - Filament 5.x
 
